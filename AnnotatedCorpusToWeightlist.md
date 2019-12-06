@@ -25,8 +25,30 @@ However, using the tag weightlist won't make the weights
 probabilistic.
 
 ##### Usage
-TODO: PRINT USAGE
+```
+usage: annotated-corpus-to-weightlist [-h] [--tag_weightlist TAG_WEIGHTLIST]
+                                      [--default_weightlist DEFAULT_WEIGHTLIST]
+                                      TAGGED_CORPUS ANALYSIS_WEIGHTLIST
 
+generate a regex weightlist given an annotated corpus.
+
+positional arguments:
+  TAGGED_CORPUS         input tagged corpus
+  ANALYSIS_WEIGHTLIST   output weightlist for specific analyses
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --tag_weightlist TAG_WEIGHTLIST
+                        output weightlist for specific tags
+  --default_weightlist DEFAULT_WEIGHTLIST
+                        output weightlist for out-of-corpus analyses
+
+If the three weightlists are used then the analyses will be prioritized
+according to: The unigram counts of analyses found in the tagged corpus, The
+number of times the tag of an unweighted analyses was found in the tagged
+corpus, Laplace smoothed weight for remaining unweighted analyses.
+
+```
 ##### Example
 TODO
 ##### Limitations
