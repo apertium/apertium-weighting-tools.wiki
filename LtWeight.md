@@ -24,8 +24,20 @@ fst will map `cat` to `dog` with a weight of `3 (1+2)`
 TODO: SO?? ADVANTAGE IN ANY WAY?
 
 ##### Usage
-TODO: PRINT USAGE
+```
+usage: lt-weight [-h] INPUT_FILE OUTPUT_FILE WEIGHTED_REGEXP_FILES
 
+weight a dictionary file using multiple regexp weightlists sequentially
+
+positional arguments:
+INPUT_FILE      the input compiled dictionary (a finite state transducer)
+OUTPUT_FILE     the weighted dictionary (a finite state transducer)
+WEIGHTED_REGEXP_FILES   the weighted weightlists in XEROX regexp format
+
+optional arguments:
+    -h, --help: show this help
+
+```
 ##### Example
 For the ambiguous English word `saw`, `apertium-eng` already gives it
 four distinct morphological analyses:
