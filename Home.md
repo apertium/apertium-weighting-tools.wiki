@@ -38,5 +38,5 @@ The project aims at implementing a set of algorithms for weighting transducers.
 ### Xerox regexp
 After a series of shot-gun debugging, I found this file
 (ftp://ftp.cis.upenn.edu/pub/cis639/public_html/docs/xfst.html)
-and it was a great help in understanding how to use XEROX regexp them
+and it was a great help in understanding how to use XEROX regexp
 -especially the `Commands <-> RE operators` section.
