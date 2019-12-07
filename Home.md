@@ -5,8 +5,8 @@ The project aims at implementing a set of algorithms for weighting transducers.
   * [Dependencies](#dependencies)
   * [Models]
     + [Weightlist generation algorithms]
-      - [annotated-corpus-to-weightlist]
-      - [unannotated-corpus-to-weightlist]
+      - [annotated-corpus-to-weightlist](https://github.com/apertium/apertium-weighting-tools/wiki/AnnotatedCorpusToWeightlist)
+      - [unannotated-corpus-to-weightlist](https://github.com/apertium/apertium-weighting-tools/wiki/UnannotatedCorpusToWeightlist)
       - [equal-weightlist]
       - [analysis-length-reweight]
       - [w2v-weightlist]
